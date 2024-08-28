@@ -6,7 +6,7 @@
 
 ## Single Colour Control
 
-On the left, you can send 20 individual colours, all spaced out in the RGB to CMY spectrum. Here the keyboard shortcuts for this page.
+On the left, you can send 20 individual colours, all spaced out in the RGB to CMY spectrum. Here the keyboard shortcuts.
 
 Key|Colour/Function 
 :---|:---      
