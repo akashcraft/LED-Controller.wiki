@@ -7,7 +7,7 @@
 ## Alert SOS
 Choose from four alerts inspired from various HITMAN 3 game locations.
 
-Key|Colour/Function 
+Key|Function 
 :---|:---      
 C|Connection Toggle
 Space|Play/Stop Alert
