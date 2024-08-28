@@ -1,5 +1,5 @@
 <img width=600px src="https://github.com/user-attachments/assets/cd95f957-19d0-464f-b410-fe24c6800e57">
-
+<br><br>
 
 > [!TIP]
 > Switch between Remote, Alert, Player, and Settings using `Tab`
@@ -10,7 +10,7 @@ On the left, you can send 20 individual colours, all spaced out in the RGB to CM
 
 Key|Colour/Function 
 :---|:---      
-C|Connect LED
+C|Connection Toggle
 Space|Power Toggle
 R|Red
 G|Green
