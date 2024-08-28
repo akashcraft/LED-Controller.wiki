@@ -17,6 +17,7 @@ G|Green
 B|Blue
 W|White
 P|Pink
+Shift|Delete Custom Colour
 ←|Decrease Brightness
 →|Increase Brightness
 
@@ -37,4 +38,10 @@ Even Numbers|Flashing Colours
 
 ## Hex Colour Control
 
-Pick a colour to your desire from the Colour Picker in the center. The colour chosen also applies to the two sliders giving an aesthetic appeal.
+Pick a colour to your desire from the colour picker in the centre. The colour chosen also applies to the two sliders giving an aesthetic appeal.
+You can then save this custom colour in any of the 5 slots in the last column of Single Colour Control.
+
+To delete a custom colour, click again whilst holding `Shift`.
+
+<img width=300 src="https://github.com/user-attachments/assets/a2461a9e-81bd-401d-9ca3-250f54ebb898">
+
