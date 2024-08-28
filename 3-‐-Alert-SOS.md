@@ -9,6 +9,6 @@ Choose from four alerts inspired from various HITMAN 3 game locations.
 
 Key|Colour/Function 
 :---|:---      
-C|Connect LED
+C|Connection Toggle
 Space|Play/Stop Alert
 1-4|Switch Alerts
