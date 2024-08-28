@@ -22,12 +22,12 @@ P|Pink
 
 ## Pulsing and Flashing Control
 
-On the right, there are 12 controls for pulsing and flashing control. White Pulsing and Flashing do not have keyboard shortcuts.
+On the right, there are 12 controls for pulsing and flashing control. White pulsing and flashing do not have keyboard shortcuts.
 
 Key|Colour/Function 
 :---|:---      
-Odd Numbers|Pulsing Modes
-Even Numbers|Flashing Modes
+Odd Numbers|Pulsing Colours
+Even Numbers|Flashing Colours
 `|Switch between Modes
 ↑|Increase Frequency
 ↓|Decrease Frequency
