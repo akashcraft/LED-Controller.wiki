@@ -37,4 +37,4 @@ Even Numbers|Flashing Modes
 
 ## Hex Colour Control
 
-Pick a colour to your desire from the Colour Picker in the center. The colour chosen also colours the two sliders giving an aesthetic appeal.
+Pick a colour to your desire from the Colour Picker in the center. The colour chosen also applies to the two sliders giving an aesthetic appeal.
