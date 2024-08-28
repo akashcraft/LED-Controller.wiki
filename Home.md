@@ -1,6 +1,5 @@
 # Welcome to the LED-Controller Wiki!
-<br>
-<img width=400 src="https://github.com/user-attachments/assets/cd95f957-19d0-464f-b410-fe24c6800e57">
+<img width=400 src="https://github.com/user-attachments/assets/f7ce1ab1-27f1-495f-b16d-cf9d5d0318d4">
 <br>
 <br>
 Learn how to connect your LED Strips and use this application.
