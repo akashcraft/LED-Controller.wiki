@@ -6,7 +6,7 @@
 
 ## Media Player
 
-This feature allows you to play videos or music and also control the LED synchronously at specific predefined timestamps of the media. The process of loading a file and adding commands is easy but there are some limitations or information that you need to be aware of. Let us start with the top toolbar.
+This feature allows you to play videos or music and also control the LED synchronously at specific predefined timestamps of the media 🎵. The process of loading a file and adding commands is easy but there are some limitations or information that you need to be aware of. Let us start with the top toolbar.
 
 ### Toolbar Controls
 
