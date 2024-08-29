@@ -18,7 +18,7 @@ Default Colour|Sends this colour to the LED if connected, each time you switch t
 User Manual|Links you to this Wiki
 Media Configurations|Opens up `/Configurations` where all media configurations are stored. You should not tamper with these files, otherwise, LightCraft will not be able load your media. LightCraft will create new ones if you choose to delete them.
 Reset Settings|Attempts to restore default settings. You will lose any custom operation codes that you may have defined. However, this will not delete your media configurations.
-Edit Operation Codes (Advanced)|Opens up `Settings.txt` where all settings are stored. You should only modify the custom operation code section carefully. It is in `.csv` formatting. Please refer the [Custom Operation Codes guide page](https://github.com/akashcraft/LED-Controller/wiki/6.-Custom-Operation-Codes).
+Edit Operation Codes (Advanced)|Opens up `Settings.txt` where all settings are stored. You should only modify the custom operation code section carefully. It is in `.csv` formatting. Please refer the [Custom Operation Codes guide page](https://github.com/akashcraft/LED-Controller/wiki/6-%E2%80%90-Custom-Operation-Codes).
 
 Key|Function 
 :---|:---      
