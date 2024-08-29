@@ -38,7 +38,7 @@ Repeat|Range - Two numbers separated by `hyphen`|Repeat value also required. Def
 
 Button|Function|Description
 :---|:---|:---
-<img width=25 src="https://github.com/user-attachments/assets/a4b5db3b-e1c5-4b9e-933e-f89b8c5b78ab">|Save|Validate and Save if the primary command was one of `Hex`, `RGB`, or `Repeat`.
+<img width=25 src="https://github.com/user-attachments/assets/a4b5db3b-e1c5-4b9e-933e-f89b8c5b78ab">|Save|Validate and save if the primary command was one of `Hex`, `RGB`, or `Repeat`.
 <img width=25 src="https://github.com/user-attachments/assets/f7438587-7aff-4ec4-b567-dc0ac86fd397">|Failure|Shown if validation and save on a command fails.
 <img width=25 src="https://github.com/user-attachments/assets/dc65f498-abed-4db9-aa0d-80dc742bdf9d">|Copy|Copy the existing command into current seeker position. Similar to `Add` but with added convenience.
 <img width=25 src="https://github.com/user-attachments/assets/a8f4f45a-300a-4bb6-9512-431e42b9daff">|Delete|Delete the command. Not available if command is a part of Repeat block.
