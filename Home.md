@@ -12,4 +12,4 @@ Most RGB LED Strips that have a Bluetooth receiver require an additional applica
 
 
 > [!WARNING]
-> Flashing lights may be sensitive or discomforting for some individuals. Please proceed with caution if you are prone to light sensitivity or seizures.
+> Flashing lights may be discomforting for some individuals. Please proceed with caution if you are prone to light sensitivity or seizures.
