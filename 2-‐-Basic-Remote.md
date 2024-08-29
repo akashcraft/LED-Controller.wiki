@@ -34,7 +34,7 @@ Even Numbers|Flashing Colours
 ↓|Decrease Frequency
 
 > [!WARNING]
-> Avoid using Flashing Mode at a high frequency for prolonged periods. Some people may be affected by flashing lights.
+> Please avoid using Flashing Mode at high frequencies for extended periods, as it may have adverse effects on individuals sensitive to flashing lights.
 
 ## Hex Colour Control
 
