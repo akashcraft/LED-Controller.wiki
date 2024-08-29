@@ -3,7 +3,7 @@
 <br>
 <br>
 Learn how to connect your LED Strips and use this application.
-Use the navigation bar on the left to browse topics.
+Use the navigation bar on the right to browse topics.
 
 ## Background
 
