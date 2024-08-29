@@ -34,7 +34,7 @@ Even Numbers|Flashing Colours
 ↓|Decrease Frequency
 
 > [!NOTE]
-> White pulsing and flashing do not have associated keyboard shortcuts.
+> White pulsing and flashing modes do not have associated keyboard shortcuts.
 
 ## Hex Colour Control
 
