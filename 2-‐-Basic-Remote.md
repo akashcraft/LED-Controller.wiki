@@ -4,7 +4,7 @@
 > [!TIP]
 > Switch between Remote, Alert, Player, and Settings using `Tab`
 
-## Single Colour Control
+## Single Colour Control 🚥 
 
 On the left, you can send 20 individual colours, all spaced out in the RGB to CMY spectrum. Here the keyboard shortcuts. ⌨️
 
@@ -21,7 +21,7 @@ Shift|Delete Custom Colour
 ←|Decrease Brightness
 →|Increase Brightness
 
-## Pulsing and Flashing Control
+## Pulsing and Flashing Control 🚥 
 
 On the right, there are 12 controls for pulsing and flashing control. White pulsing and flashing do not have keyboard shortcuts.
 
