@@ -10,7 +10,7 @@ Using nRF Connect, you can see several interfaces provided by the LED strip whic
 <br><br>
 <img width=250 src="https://github.com/user-attachments/assets/daedcf7b-8da0-4093-a051-60e4501accc6">
 
-Now we need to figure out what packet should be sent to the LED? You may stop at this point and try connecting the LED strip in LightCraft just by the MAC Address and UUID alone. If choose to go further and configure Custom Operation Codes, please refer the [Custom Operation Codes guide page](https://github.com/akashcraft/LED-Controller/wiki/6.-Custom-Operation-Codes).
+Now we need to figure out what packet should be sent to the LED? You may stop at this point and try connecting the LED strip in LightCraft just by the MAC Address and UUID alone. Should you wish to go further and configure Custom Operation Codes, please refer the [Custom Operation Codes guide page](https://github.com/akashcraft/LED-Controller/wiki/6.-Custom-Operation-Codes).
 <br><br>
 <img width=250 src="https://github.com/user-attachments/assets/e9018dc0-cf64-4b89-a06c-00b2611ac12d">
 
