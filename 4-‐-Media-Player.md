@@ -9,7 +9,7 @@ This feature allows you to play videos or music and also control the LED synchro
 
 Button|Function|Description
 :---|:---|:---
-<img width=30 src="https://github.com/user-attachments/assets/d004a2a9-7067-4d71-935d-e69071e16201">|Load Media|Only `mp3` or `mp4` files are supported. Loaded files are remembered by default. You can change this behaviour in Settings. Corrupt media or configuration files are rejected. LightCraft stores the saved commands in `/Configurations/<MediaName>LightCraft.txt`. Make sure LightCraft has write access.
+<img width=30 src="https://github.com/user-attachments/assets/d004a2a9-7067-4d71-935d-e69071e16201">|Load Media|Only `mp3` or `mp4` files are supported. Loaded files are remembered by default. You can change this behaviour in Settings. Corrupt media or configuration files are rejected. Commands are saved in `/Configurations/<MediaName>LightCraft.txt`. Make sure LightCraft has write access.
 <img width=30 src="https://github.com/user-attachments/assets/dfdb9227-eb9f-4106-bf13-bc4205a0ad78">|Link Toggle|Control whether LightCraft should send commands to the LED during playback. For linking, LED needs to be connected first.
 <img width=30 src="https://github.com/user-attachments/assets/823bb58e-43cc-47d7-a2f9-b276cea067d1">|Add Command|Add a new command at the seeker timestamp. If a command already exists at that timestamp, you will be asked choose another timestamp. By design, a single colour command of `Red` is created.
 <img width=30 src="https://github.com/user-attachments/assets/06bbe0db-0ca0-4d8c-a111-23d594c5ee6c">|Seek Precision|Control seek precision for keyboard binding. Choose between `0.1s`, `0.5s`, `1s`, `2s`, `5s`, `10s`, or `30s`.
