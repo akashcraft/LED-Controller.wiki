@@ -13,7 +13,7 @@ Button|Function|Description
 <img width=30 src="https://github.com/user-attachments/assets/dfdb9227-eb9f-4106-bf13-bc4205a0ad78">|Link Toggle|Control whether LightCraft should send commands to the LED during playback. For linking, LED needs to be connected first.
 <img width=30 src="https://github.com/user-attachments/assets/823bb58e-43cc-47d7-a2f9-b276cea067d1">|Add Command|Add a new command at the seeker timestamp. If a command already exists at that timestamp, you will be asked choose another timestamp. By design, a single colour command of `Red` is created.
 <img width=30 src="https://github.com/user-attachments/assets/06bbe0db-0ca0-4d8c-a111-23d594c5ee6c">|Seek Precision|Control seek precision for keyboard binding. Choose between `0.1s`, `0.5s`, `1s`, `2s`, `5s`, `10s`, or `30s`.
-<img width=30 src="https://github.com/user-attachments/assets/67e3614b-e7bb-4ca8-9e02-b15084dff546">|Stop|Stop Playback. Video output window will also be closed. Seeker position set back to 0. Also reverts to Default Colour chosen in Settings.
+<img width=30 src="https://github.com/user-attachments/assets/67e3614b-e7bb-4ca8-9e02-b15084dff546">|Stop|Stop Playback. Video output window will also be closed. Seeker position sets back to 0. Also reverts to Default Colour chosen in Settings.
 <img width=30 src="https://github.com/user-attachments/assets/c75d5162-243f-4672-9253-e287de927fc4">|Play/Pause|Self Explanatory. Also reverts to Default Colour chosen in Settings.
 
 ### Available Commands
