@@ -12,7 +12,7 @@ After you enabled android debugging, enable Bluetooth HCI Snoop Log. You will ne
 <img width=650 src="https://github.com/user-attachments/assets/7c8ab554-f928-4ef5-b533-3dcde2b26791">
 
 ### Data Packet
-It will take some trial and error to pinpoint the exact packet. After selecting `Blue` on the manufacturer's application, you can see above that the data packet sent was `560000ff00f0aa`. Send more commands like `Green` and `Red`, and you will quickly notice the pattern formed as `5600ff0000f0aa` and `56ff000000f0aa`. So the range from the 3rd hexadecimal to the 8th hexadecimal contained the Hex Colour Code in the form of RGB.
+Some trial and error is needed to pinpoint the exact packet. After selecting `Blue` on the manufacturer's application, you can see above that the data packet sent was `560000ff00f0aa`. Send more commands like `Green` and `Red`, and you will quickly notice the pattern formed as `5600ff0000f0aa` and `56ff000000f0aa`. So the range from the 3rd hexadecimal to the 8th hexadecimal contained the Hex Colour Code in the form of RGB.
 
 You can try other commands and try noting down data packets for Pulsing, Flashing, On, Off, and so on. Use [nRF Connect](https://play.google.com/store/apps/details?id=no.nordicsemi.android.mcp&hl=en_CA) again to send the bytearray and verify if it works without the manufacturer's application.
 
