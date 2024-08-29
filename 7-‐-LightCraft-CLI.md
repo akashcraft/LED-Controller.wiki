@@ -23,7 +23,7 @@ Quit|`quit`,`exit`
 
 ### Media Player
 > [!WARNING]
-> Commands are processed synchronously with delay functions. You cannot control playback or send new commands until the media stops playing. It may be difficult to time the media exactly as there is no correlation between playback and commands.
+> Commands are processed synchronously with delay functions. It may be difficult to sync the media and LED strip exactly as there is no correlation between the two. You cannot control playback or send new commands until the media stops playing.
 
 Rename your media and configuration files in the source code around line `Line 36`. The configuration file for CLI version is different than GUI are not cross compatible. The format of the configuration file should be as follows. You need to create this file manually.
 
