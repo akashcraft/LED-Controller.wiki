@@ -29,7 +29,8 @@ RGB|RGB values separated by `Space`|Default value is `255 0 0`
 Pulse|Predefined Pulse Colours|Frequency also required. Default value is `10`.
 Flash|Predefined Flash Colours|Frequency also required. Default value is `10`.
 Repeat|Range - Two numbers separated by `hyphen`|Repeat value also required. Default value is `1`.
-<br><br>
+
+
 > [!NOTE]
 > Repeated commands are not available for deletion and are also sent differently to the LED in the backend. They are not tied to the main event loop. Removing the Repeat command will restore normal operation. The specified range is indicated by a darker or lighter colour depending on the theme. You cannot add new commands within a Repeat block. You also cannot repeat a block which already contains another Repeat command.
 
