@@ -1,5 +1,5 @@
 ## Custom Operation Codes
-Here comes the fun part for those advanced users. This was added to make the application universal and not be restricted to one LED strip model giving more flexibility to users.
+Here comes the fun part for those advanced users 🤓. This was added to make the application universal and not be restricted to one LED strip model giving more flexibility to users 💎.
 
 ### WireShark
 Going back to the first [Connection guide page](https://github.com/akashcraft/LED-Controller/wiki/1-%E2%80%90-Connecting-LED-Strips), we stopped at finding the UUID interface of the LED Strips. To know what data packets should be sent to the LED strip. Install [WireShark](https://www.wireshark.org/download.html) and enable Android debugging on your phone. We will be capturing the Bluetooth HCI Snoop Log while sending commands to the LED strip from the original manufacturer's application.
