@@ -1,6 +1,9 @@
 <img width=600px src="https://github.com/user-attachments/assets/bae4fb64-e2ea-4c79-ad48-da6e79a57d52">
 <br><br>
 
+> [!TIP]
+> Switch between Remote, Alert, Player, and Settings using `Tab`
+
 ## Media Player
 
 This feature allows you to play videos or music and also control the LED synchronously at specific predefined timestamps of the media. The process of loading a file and adding commands is easy but there are some limitations or information that you need to be aware of. Let us start with the top toolbar.
