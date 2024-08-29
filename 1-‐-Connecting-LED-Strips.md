@@ -6,7 +6,7 @@ With the pre-requisites out of the way, I recommend you use [nRF Connect](https:
 <img width=450 src="https://github.com/user-attachments/assets/e146fcf4-04c1-430b-a36c-644e9f2718fb">
 
 ### Getting Characteristic UUID
-Using nRF Connect, you can see several interfaces provided by the LED strip. It maybe either read only or write only. We are interested in writing to the LED strip. Open up a write interface and here you can send data packets directly to the LED.
+Using nRF Connect, you can see several interfaces provided by the LED strip which can be either read or write only. We are interested in writing to the LED strip. Open up a write interface and here you can send data packets directly to the LED.
 <br><br>
 <img width=250 src="https://github.com/user-attachments/assets/daedcf7b-8da0-4093-a051-60e4501accc6">
 
