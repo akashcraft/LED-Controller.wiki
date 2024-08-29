@@ -39,7 +39,7 @@ Even Numbers|Flashing Colours
 ## Hex Colour Control
 
 Pick a colour to your desire from the colour picker in the centre. Brightness can be adjusted using the horizontal slider. The colour chosen also applies to the two sliders giving an aesthetic appeal.
-You can then save this custom colour in any of the 5 slots in the last column of Single Colour Control.
+You can then save this custom colour by clicking in any of the 5 slots in the last column of Single Colour Control.
 
 > [!TIP]
 > To delete a custom colour, click again whilst holding `Shift`.
