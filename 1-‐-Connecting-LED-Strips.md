@@ -1,7 +1,3 @@
-## Background
-
-Most RGB LED Strips that have a Bluetooth receiver require an additional application to interface with. These are the mobile applications published by the manufacturer. Who knows what is running in the background in some dodgy looking application. So, I wanted to create my own application to interface with the LED Strips as a fun project.
-
 ## Getting LED MAC Address
 Just as a reminder, some LED Strips do not come with a Bluetooth receiver. The tiny controller board in that plastic box may only contain your traditional IR receiver. Please confirm again before using LightCraft. 
 
