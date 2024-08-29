@@ -2,12 +2,12 @@
 Here comes the fun part for those advanced users. This was added to make the application universal and not be restricted to one LED strip model giving more flexibility to users.
 
 ### WireShark
-Going back to the first [Connection guide page](https://github.com/akashcraft/LED-Controller/wiki/1-%E2%80%90-Connecting-LED-Strips), we stopped at finding the UUID interface of the LED Strips. To know what data packets should be sent to the LED strip. Install [WireShark](https://www.wireshark.org/download.html) and enable Android debugging on your phone. We will be capturing the Bluetooth HCI Snoop Log while sending commands to the LED strip from the original manufacturer's application. You may manually extract the log using `adb` commands but it is much easier to do with WireShark. It also includes a built-in hex editor and viewer.
+Going back to the first [Connection guide page](https://github.com/akashcraft/LED-Controller/wiki/1-%E2%80%90-Connecting-LED-Strips), we stopped at finding the UUID interface of the LED Strips. To know what data packets should be sent to the LED strip. Install [WireShark](https://www.wireshark.org/download.html) and enable Android debugging on your phone. We will be capturing the Bluetooth HCI Snoop Log while sending commands to the LED strip from the original manufacturer's application.
 <br><br>
 <img width=250 src="https://github.com/user-attachments/assets/6b49c290-cfa2-4d98-a7b9-ebddb972c9a1">
 
 ### Bluetooth HCI Snoop Log
-After you enabled android debugging, enable Bluetooth HCI Snoop Log. You will need to toggle Bluetooth on and off. Connect your phone with your PC and start capturing the log from WireShark.
+After you enabled android debugging, enable Bluetooth HCI Snoop Log. You will need to toggle Bluetooth on and off. You may manually extract the log using `adb` commands but it is much easier to do with WireShark. It also includes a built-in hex editor and viewer. Connect your phone with your PC and start capturing the log from WireShark.
 <br><br>
 <img width=650 src="https://github.com/user-attachments/assets/7c8ab554-f928-4ef5-b533-3dcde2b26791">
 
