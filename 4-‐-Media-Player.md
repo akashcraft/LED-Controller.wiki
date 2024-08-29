@@ -21,8 +21,8 @@ Button|Function|Description
 Primary|Secondary|Notes
 :---|:---|:---
 Single|Predefined Colours|Default value is `Red`
-Hex|Valid Hex Code without `#`|Requires additional `Save` to validate input
-RGB|RGB values separated by `Space`|Requires additional `Save` to validate input
+Hex|Valid Hex Code without `#`|Default value is `FF0000`
+RGB|RGB values separated by `Space`|Default value is `255 0 0`
 Pulse|Predefined Pulse Colours|Frequency also required. Default value is `10`.
 Flash|Predefined Flash Colours|Frequency also required. Default value is `10`.
 Repeat|Range - Two numbers separated by `hyphen`|Repeat value also required. Default value is `1`.
