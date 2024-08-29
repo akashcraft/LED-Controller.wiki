@@ -2,10 +2,10 @@
 <br><br>
 
 > [!TIP]
-> Switch between Remote, Alert, Player, and Settings using `Tab`
+> Switch between Remote, Alert, Player, and Settings using `Tab` 
 
 ## Settings
-On this page, you will read about what each of the settings does. 
+On this page, you will read about what each of the settings does ⚙️. 
 Setting|Description
 :---|:---      
 LED MAC Address|Enter the MAC Address you found earlier. Refer the [Connection guide page](https://github.com/akashcraft/LED-Controller/wiki/1-%E2%80%90-Connecting-LED-Strips).
