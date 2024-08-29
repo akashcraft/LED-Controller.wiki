@@ -25,10 +25,11 @@ Quit|`quit`,`exit`
 > [!WARNING]
 > Commands are processed synchronously with delay functions. You cannot control playback or send new commands until the media stops playing. It may be difficult to time the media exactly as there is no correlation between playback and commands.
 
-Rename your media and configuration files in the source code around line `Line 36`. The configuration file for CLI version is different than GUI are not cross compatible. The format of the configuration should be as follows. You need to create this file manually.
+Rename your media and configuration files in the source code around line `Line 36`. The configuration file for CLI version is different than GUI are not cross compatible. The format of the configuration file should be as follows. You need to create this file manually.
 
 ```
 [delay in seconds] [any command from above]
+[...more similar lines]
 ```
 For added convenience you can repeat commands in the following example. Simply provide the delay, number of times to repeat, and a list of command strings from the table above.
 
