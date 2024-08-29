@@ -17,7 +17,7 @@ It will take some trial and error to pinpoint the exact packet. After selecting 
 You can try other commands and try noting down data packets for Pulsing, Flashing, On, Off, and so on. Use [nRF Connect](https://play.google.com/store/apps/details?id=no.nordicsemi.android.mcp&hl=en_CA) again to send the bytearray and verify if it works without the manufacturer's application.
 
 ### LightCraft Settings
-Open the `Custom Operation Codes (Advanced)` settings in LightCraft. In the notepad that opens, change the operation codes you found. For example.
+Open the `Custom Operation Codes (Advanced)` settings in LightCraft. In the notepad that opens, change the operation codes you found. Only change the second entry of hexadecimal. Do not add spaces. An example is shown below.
 
 ```
 Flash
