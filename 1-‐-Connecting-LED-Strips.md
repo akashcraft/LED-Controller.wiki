@@ -1,7 +1,7 @@
 ### Getting LED MAC Address
-Just as a reminder, some LED strips do not come with a Bluetooth receiver. The tiny controller board in that plastic box may only contain your traditional IR receiver. Please confirm again before using LightCraft. 
+Just as a reminder, many LED strips do not come with a Bluetooth receiver. The tiny controller board in that plastic box may only contain your traditional IR receiver. Please confirm again before using LightCraft. 
 
-With the pre-requisites out of the way, I recommend you use [nRF Connect](https://play.google.com/store/apps/details?id=no.nordicsemi.android.mcp&hl=en_CA) to get your LED MAC Address. My LED name was QHM-0A9E and most models do follow this format.
+With the pre-requisites out of the way, I recommend you use [nRF Connect](https://play.google.com/store/apps/details?id=no.nordicsemi.android.mcp&hl=en_CA) to get your LED MAC Address. My LED name was QHM-0A9E and similar models do follow this format.
 <br><br>
 <img width=450 src="https://github.com/user-attachments/assets/e146fcf4-04c1-430b-a36c-644e9f2718fb">
 
