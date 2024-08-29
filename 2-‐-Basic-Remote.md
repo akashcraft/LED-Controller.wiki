@@ -6,7 +6,7 @@
 
 ## Single Colour Control
 
-On the left, you can send 20 individual colours, all spaced out in the RGB to CMY spectrum. Here the keyboard shortcuts.
+On the left, you can send 20 individual colours, all spaced out in the RGB to CMY spectrum. Here the keyboard shortcuts. ⌨️
 
 Key|Colour/Function 
 :---|:---      
@@ -36,7 +36,7 @@ Even Numbers|Flashing Colours
 > [!WARNING]
 > Please avoid using Flashing Mode at high frequencies for extended periods, as it may have adverse effects on individuals sensitive to flashing lights.
 
-## Hex Colour Control
+## Hex Colour Control 🚥 
 
 Pick a colour to your desire from the colour picker in the centre. The colour chosen also applies to the two sliders giving an aesthetic appeal.
 You can then save this custom colour in any of the 5 slots in the last column of Single Colour Control.
