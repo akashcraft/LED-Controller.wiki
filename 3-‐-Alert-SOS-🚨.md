@@ -5,7 +5,7 @@
 > This feature can mimic real-life sounds which may be perceived as an actual alert along with pulsing and flashing lights. Use at your own risk.
 
 ## Alert SOS
-Choose from four alerts inspired from various HITMAN 3 game locations. 🚨 
+Choose from four alerts inspired from various HITMAN 3 game locations 🎮. 
 
 Key|Function 
 :---|:---      
