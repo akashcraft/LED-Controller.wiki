@@ -14,7 +14,7 @@ Dark Mode|Toggle Theme (Requires Restart)
 Auto Connect|LightCraft will automatically attempt a connection and turn on the LED on startup
 Enable Keyboard Shortcuts|Self Explanatory
 Remember Loaded Files|Choose whether LightCraft should save the last successfully loaded media for the Media Player feature. If turned off, you will have to load media manually each time.
-Default Colour|Sends this colour to the LED if connected each time you switch tabs or control playback in Media player
+Default Colour|Sends this colour to the LED if connected, each time you switch tabs or control playback in Media player
 User Manual|Links you to this Wiki
 Media Configurations|Opens up `/Configurations/` where all media configurations are stored. You should not tamper with these files, otherwise, LightCraft will not be able load your media. LightCraft will create new ones if you choose to delete them.
 Reset Settings|Attempts to restore default settings. You will lose any custom operation codes that you may have defined. However, this will not delete your media configurations.
