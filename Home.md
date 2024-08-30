@@ -10,6 +10,6 @@ Use the navigation bar on the right to browse topics. ⚡
 
 Most RGB LED Strips that have a Bluetooth receiver require an additional application to interface with. These are the mobile applications published by the manufacturer. Who knows what is running in the background in some dodgy looking application. So, I wanted to create my own application to interface with the LED Strips as a fun project.
 
-
-> [!WARNING]
-> Flashing lights may be discomforting for some individuals. Please proceed with caution if you are prone to light sensitivity or seizures.
+## Donation
+If you like my work and would like to donate me, I would really appreciate it!<br><br>
+[<img align="centre" src="https://github.com/user-attachments/assets/2ebd1ec4-0b2c-476d-98d1-267a08e9cd16">](https://www.paypal.com/donate/?business=YFEQJ9D5KR9PW&no_recurring=0&item_name=Thank+you+for+considering+to+donate+me%21+This+way+I+can+keep+developing+more+applications+for+you.&currency_code=CAD)
